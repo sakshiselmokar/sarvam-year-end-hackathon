@@ -36,15 +36,44 @@
       timer=setTimeout(finish,maxMs);
     });
   }
+  function retryDelay(ms, signal) {
+    return new Promise((resolve,reject)=>{
+      const aborted=()=>{clearTimeout(timer);reject(new DOMException('The demo was closed.','AbortError'));};
+      const timer=setTimeout(()=>{signal.removeEventListener('abort',aborted);resolve();},ms);
+      if(signal.aborted){clearTimeout(timer);reject(new DOMException('The demo was closed.','AbortError'));return;}
+      signal.addEventListener('abort',aborted,{once:true});
+    });
+  }
+  async function networkRetry(operation, signal) {
+    for(let attempt=0;attempt<3;attempt++) {
+      if(signal.aborted)throw new DOMException('The demo was closed.','AbortError');
+      try { return await operation(); }
+      catch(error) {
+        const retryable=error.name==='TypeError'||error.name==='NetworkError'||error.retryable===true;
+        if(!retryable||error.name==='AbortError'||attempt===2||signal.aborted)throw error;
+        await retryDelay(attempt===0?300:900,signal);
+      }
+    }
+  }
   async function fetchData(path, body, binary = false) {
-    const response = await fetch(path, {method:body === undefined?'GET':'POST',headers:body instanceof FormData?{}:{'content-type':'application/json'},body:body === undefined?undefined:body instanceof FormData?body:JSON.stringify(body),signal:state.controller.signal});
-    if (!response.ok) { const error = await response.json().catch(()=>({})); throw new Error(error.error || `The live service returned ${response.status}.`); }
-    return binary ? response.blob() : response.json();
+    const signal=state.controller.signal;
+    return networkRetry(async()=>{
+      const response = await fetch(path, {method:body === undefined?'GET':'POST',headers:body instanceof FormData?{}:{'content-type':'application/json'},body:body === undefined?undefined:body instanceof FormData?body:JSON.stringify(body),signal});
+      if (!response.ok) {
+        const data=await response.json().catch(()=>({}));
+        const error=new Error(data.error || `The live service returned ${response.status}.`);
+        error.retryable=[502,503,504].includes(response.status);throw error;
+      }
+      return binary ? response.blob() : response.json();
+    },signal);
   }
   async function transcribe(path, language) {
-    const response = await fetch(path, {signal:state.controller.signal});
-    if (!response.ok) throw new Error('The supplied voice clip could not be loaded.');
-    const file = await response.blob();
+    const signal=state.controller.signal;
+    const file=await networkRetry(async()=>{
+      const response=await fetch(path,{signal});
+      if(!response.ok){const error=new Error('The supplied voice clip could not be loaded.');error.retryable=[502,503,504].includes(response.status);throw error;}
+      return response.blob();
+    },signal);
     const form = new FormData(); form.append('file',file,'hunar-demo.wav');form.append('language',language);
     const result = await fetchData('/api/transcribe',form);
     if (!result.text?.trim()) throw new Error('The voice clip returned no transcript.');
