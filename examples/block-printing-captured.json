@@ -1,0 +1,111 @@
+{
+  "title": "Block Printing on Cotton Fabric",
+  "summary": "A practical guide to block printing on prewashed dry cotton laid flat on a padded table. It covers preparing a thin, even film of fabric paint in a tray, dipping only the carved face of a wooden block, testing on scrap cotton, adjusting paint volume to prevent edge bleeding, pressing evenly with the palm to avoid faint corners, lifting straight up to prevent smearing, and following the paint maker’s drying instructions.",
+  "expert": "Community expert",
+  "category": "Textile / Printmaking",
+  "duration": "Self-paced",
+  "steps": [
+    {
+      "title": "Prepare the fabric and surface",
+      "detail": "Lay prewashed dry cotton flat on a padded table.",
+      "why": "A stable, padded surface prevents shifting and ensures even contact during printing."
+    },
+    {
+      "title": "Prepare the paint film",
+      "detail": "Spread fabric paint in a thin, even layer in a tray; the tray should have a thin even film, not a deep pool.",
+      "why": "A thin film prevents excess paint from transferring to the block and causing edge bleed."
+    },
+    {
+      "title": "Load the block",
+      "detail": "Dip only the carved face of the wooden block into the paint.",
+      "why": "Loading only the carved face avoids unwanted paint on the block edges and back."
+    },
+    {
+      "title": "Test on scrap cotton",
+      "detail": "Print on scrap cotton first; check that the carved lines stay clear and edges do not spread.",
+      "why": "A test print reveals whether the paint film is too thick before printing the main piece."
+    },
+    {
+      "title": "Adjust paint if edges bleed",
+      "detail": "If edges bleed or lines fill in, reduce the paint and test again.",
+      "why": "Reducing paint restores crisp edges and keeps carved details from filling in."
+    },
+    {
+      "title": "Press evenly for corners",
+      "detail": "If a corner is faint, press evenly with your palm without rocking.",
+      "why": "Even palm pressure ensures full contact so no area is left faint."
+    },
+    {
+      "title": "Lift straight up",
+      "detail": "Lift the block straight up so the print does not smear.",
+      "why": "A vertical lift prevents dragging the wet paint across the fabric."
+    },
+    {
+      "title": "Dry according to instructions",
+      "detail": "Follow the paint maker instructions for drying.",
+      "why": "Manufacturer instructions account for the specific paint formulation and fabric interaction."
+    }
+  ],
+  "decisions": [
+    {
+      "condition": "Edges bleed or carved lines fill in on the scrap print",
+      "action": "Reduce the paint in the tray and test again."
+    },
+    {
+      "condition": "A corner of the print is faint",
+      "action": "Press evenly with your palm without rocking."
+    }
+  ],
+  "pitfalls": [
+    {
+      "mistake": "Using a deep pool of paint in the tray",
+      "fix": "Spread paint into a thin even film, not a deep pool, and verify with a scrap print."
+    },
+    {
+      "mistake": "Rocking or uneven pressure when pressing the block",
+      "fix": "Press evenly with your palm without rocking to ensure full contact and avoid faint corners."
+    },
+    {
+      "mistake": "Lifting the block at an angle",
+      "fix": "Lift straight up so the print does not smear."
+    }
+  ],
+  "challenge": {
+    "question": "You notice the carved lines on your test print have filled in and the edges look fuzzy. What do you do next?",
+    "answer": "Reduce the paint in the tray to a thinner even film, then test again on scrap cotton to confirm the carved lines stay clear and edges do not spread."
+  },
+  "sourceQuotes": [
+    "Use prewashed dry cotton, laid flat on a padded table.",
+    "Spread fabric paint in a thin layer on a tray.",
+    "Dip only the carved face of the wooden block.",
+    "Print on scrap cotton first.",
+    "If the edges bleed, reduce the paint and test again.",
+    "If a corner is faint, press evenly with your palm without rocking.",
+    "Lift straight up so the print does not smear.",
+    "Follow the paint maker instructions for drying."
+  ],
+  "provenance": "expert-interview",
+  "sourceTranscript": [
+    {
+      "role": "user",
+      "content": "I teach block printing. Use prewashed dry cotton, laid flat on a padded table. Spread fabric paint in a thin layer on a tray. Dip only the carved face of the wooden block. Print on scrap cotton first. If the edges bleed, reduce the paint and test again. If a corner is faint, press evenly with your palm without rocking. Lift straight up so the print does not smear. Follow the paint maker instructions for drying."
+    },
+    {
+      "role": "assistant",
+      "content": "You mentioned laying the cotton flat on a padded table and using a thin paint layer to avoid edge bleeding. What specific sensory cues—like the paint’s sheen or the fabric’s tension—tell you the layer is thin enough before you dip the block?"
+    },
+    {
+      "role": "user",
+      "content": "The tray should have a thin even film, not a deep pool. I check by making a scrap print: the carved lines should stay clear. If they fill in or the edges spread, I reduce the paint and test again."
+    },
+    {
+      "role": "assistant",
+      "content": "Got it—you rely on that scrap print to judge film thickness. When lines fill in or edges spread, do you scrape excess paint off the block face, or do you wipe the block and re-dip into a fresher, thinner layer?"
+    }
+  ],
+  "language": "en-IN",
+  "createdAt": "2026-12-29T15:35:13.878Z",
+  "id": "skill-1798558513878",
+  "sample": false,
+  "art": "custom"
+}

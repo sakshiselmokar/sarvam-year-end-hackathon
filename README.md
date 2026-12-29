@@ -10,6 +10,10 @@ An expert often knows *when* to change something without being able to write a m
 
 ## Demo
 
+**[Open the live Hunar studio](https://hunar-skill-relay.krishnaveni564091.chatgpt.site)** · **[Public source](https://github.com/sakshiselmokar/sarvam-year-end-hackathon)**
+
+![Hunar studio library](docs/screenshots/library.jpg)
+
 1. Open the studio and explore one of the three clearly labelled sample skills.
 2. Select **Capture a skill** and explain a practical skill by typing or recording a short voice note.
 3. Answer the apprentice's follow-up question about a cue, mistake or decision.
@@ -94,6 +98,10 @@ Skill library → browser localStorage → JSON / Markdown export
 - The MVP supports short voice turns, not full-duplex calls or telephony. It does not clone an expert's voice.
 - No real expert recordings, customer transcripts or proprietary Boondi/Gantry code are included. This implementation is new for the hackathon.
 - High-risk professional training is outside the intended use. Hunar is a practical knowledge aid, not a certification system.
+
+## Example skill
+
+Import [the live-generated block-printing card](examples/block-printing-captured.json) to explore a complete captured skill. This is generated from an authored demonstration script, not a real expert interview.
 
 ## Submission materials
 

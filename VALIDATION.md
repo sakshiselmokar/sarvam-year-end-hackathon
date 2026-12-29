@@ -21,7 +21,7 @@ The test material was an authored block-printing explanation, not customer data 
 
 ## Browser checks
 
-The local studio was opened in the in-app browser. The illustrated library, skill details, capture screen and a real source-grounded learner response were inspected. Additional final browser verification is recorded in the delivery message.
+The local studio was opened in the in-app browser. The illustrated library, skill details, capture screen and a real source-grounded learner response were inspected. A full authored expert interview was extracted into an eight-step card in the browser; decisions, a live Marathi learner answer and challenge feedback were inspected. JSON export succeeded. The public hosted URL was then opened, showed the configured Sarvam connection, and returned a real grounded learner answer.
 
 ## Limits
 

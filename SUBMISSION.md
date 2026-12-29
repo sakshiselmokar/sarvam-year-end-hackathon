@@ -3,6 +3,7 @@
 **Project:** Hunar · हुनर  
 **Tagline:** Someone knows. Someone could learn.  
 **Track:** Learn a New Skill  
+**Live demo:** https://hunar-skill-relay.krishnaveni564091.chatgpt.site  
 **GitHub:** https://github.com/sakshiselmokar/sarvam-year-end-hackathon
 
 ## Short description
