@@ -1,0 +1,14 @@
+{
+  "name": "hunar-skill-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turn lived experience into an interactive apprenticeship, in your own language.",
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/local.mjs",
+    "start": "node --env-file-if-exists=.env server/local.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
