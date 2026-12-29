@@ -57,3 +57,7 @@ The prepared demo completed in actual Chrome: supplied Hindi voice was transcrib
 Published source `25c9c0d2f0394a5695b36e05887df48c70f3f3a5` was checked in real Chrome. Its full prepared cooking pipeline completed with a five-step card, Marathi answer and spoken MP3. Native expert, learner and final-answer audio all reported readyState 4 and no media error; the sample clips finished and final speech playback advanced past 15 seconds. The illustrative photo loaded successfully. The initial network fetch failed despite bounded automatic retries; pressing Retry live step completed the pipeline. Therefore this run verifies recovery and completion, not an uninterrupted first-click run. Physical microphone success remains unverified. `npm test` passes all three test files (22 focused cases).
 
 The public app is deployed and source pushed. The demo video and final competition submission remain outstanding; see CLAUDE_HANDOFF.md for review, recording and official-rule references.
+
+## Distinct voice update
+
+Regenerated the supplied Hindi expert clip with female Roopa (`roopa_hi_companion`), keeping the male learner sample distinct. Hunar's live reply now explicitly selects female Aparna (`aparna_hi_customer`). A real Marathi reply returned a valid 72,576-byte MP3 with this persona. Automated checks and build pass after the change. Stock personas only; no voice cloning.

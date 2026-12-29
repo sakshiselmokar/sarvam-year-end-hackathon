@@ -97,7 +97,7 @@ export async function handleApi(request, env = {}, fetcher = fetch) {
       const speech = text(body.text, 2400); if (!speech) throw new ApiError('There is no text to read.');
       const model = env.SARVAM_TTS_MODEL || 'bulbul:v4-flash';
       const codec = body.format === 'mp3' ? 'mp3' : 'wav';
-      const data = await sarvam('/text-to-speech', key, { text: speech, language_code: languageCode(body.language), model, ...(model === 'bulbul:v3' ? { speaker: 'shubh' } : {}), speech_sample_rate: 24000, output_audio_codec: codec }, fetcher);
+      const data = await sarvam('/text-to-speech', key, { text: speech, language_code: languageCode(body.language), model, speaker: model === 'bulbul:v3' ? 'priya' : 'aparna_hi_customer', speech_sample_rate: 24000, output_audio_codec: codec }, fetcher);
       if (!data.audios?.[0]) throw new ApiError('No audio was returned. Please retry.', 502);
       const bytes = Uint8Array.from(atob(data.audios[0]), c => c.charCodeAt(0));
       return new Response(bytes, { headers: { 'content-type': codec === 'mp3' ? 'audio/mpeg' : 'audio/wav', 'cache-control': 'no-store' } });

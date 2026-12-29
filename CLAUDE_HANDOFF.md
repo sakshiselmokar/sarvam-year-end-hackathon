@@ -31,6 +31,7 @@ Discord-specific final form instructions, video length/format limits and any lat
 
 - Three actual Sarvam integrations: Saaras v4, Sarvam 105B, Bulbul v4 Flash. See server/api.mjs for configured model identifiers.
 - Sample voices are original pre-generated Sarvam speech for an authored fictional scenario. They are not a live family interview.
+- Distinct role voices: expert/explainer uses female Roopa (`roopa_hi_companion`), learner uses the male Shubh default, and live Hunar replies use female Aparna (`aparna_hi_customer`). Preserve these differences in the video; see ASSETS.md.
 - Transcription, interview, extraction, learner reply and final speech generation run live. API failures are visible; completed stages survive Retry live step.
 - The poha photo is an AI-generated illustration, not a real uploaded cooking result. Photo captions ground the model; image pixels are not analyzed for doneness.
 - A complete supplied-voice flow has passed in real Chrome and in the integration script. Physical microphone capture on this particular device has not been established as passing. Do not claim it was.
