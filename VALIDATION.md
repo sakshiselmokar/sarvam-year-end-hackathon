@@ -51,3 +51,9 @@ The full supplied-media pipeline passed against real Sarvam APIs: Hindi sample W
 ## Chrome one-click verification
 
 The prepared demo completed in actual Chrome: supplied Hindi voice was transcribed, interview and skill card were generated, Marathi voice was transcribed, and a grounded answer plus MP3 were produced. Open this skill saved the generated six-step card with the compressed 1000px illustrative photo; the photo gallery was visibly verified. Native direct image/sample WAV loading was inconsistent in that run, so photo rendering was changed to the working fetch→Blob path, native sample playback to MP3, and static assets gained decode caching and byte-range support. Narration now finishes before the next voice begins. These final presentation changes are being retested. 22 focused checks cover the API, microphone cleanup/timeout/silence, WAV interoperability and binary/range serving.
+
+## Final published build · 22:38 IST
+
+Published source `25c9c0d2f0394a5695b36e05887df48c70f3f3a5` was checked in real Chrome. Its full prepared cooking pipeline completed with a five-step card, Marathi answer and spoken MP3. Native expert, learner and final-answer audio all reported readyState 4 and no media error; the sample clips finished and final speech playback advanced past 15 seconds. The illustrative photo loaded successfully. The initial network fetch failed despite bounded automatic retries; pressing Retry live step completed the pipeline. Therefore this run verifies recovery and completion, not an uninterrupted first-click run. Physical microphone success remains unverified. `npm test` passes all three test files (22 focused cases).
+
+The public app is deployed and source pushed. The demo video and final competition submission remain outstanding; see CLAUDE_HANDOFF.md for review, recording and official-rule references.

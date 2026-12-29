@@ -14,6 +14,8 @@ An expert often knows *when* to change something without being able to write a m
 
 ## One-click demo
 
+For external review and video preparation, read [CLAUDE_HANDOFF.md](CLAUDE_HANDOFF.md), including official rule sources and known verification limits.
+
 Click **Try the cooking demo**. Watch three stages: **Hear the expert → Keep the know-how → Ask & learn**. The supplied Hindi voice is transcribed, a contextual interview question and skill card are generated, then a supplied Marathi learner question receives a grounded spoken answer. Click **Open this skill** to explore the generated card and photo.
 
 Sample media are clearly labelled. The demo does not pretend that a real expert is speaking live or that the image has been visually analyzed.
