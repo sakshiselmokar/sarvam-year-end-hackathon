@@ -11,7 +11,7 @@ function checkRate(request) {
   if (requestWindows.size < 3000 || requestWindows.has(ip)) requestWindows.set(ip, window);
 }
 const LANGUAGES = { en: 'en-IN', hi: 'hi-IN', mr: 'mr-IN', 'en-IN': 'en-IN', 'hi-IN': 'hi-IN', 'mr-IN': 'mr-IN', English: 'en-IN', Hindi: 'hi-IN', Marathi: 'mr-IN' };
-export class ApiError extends Error { constructor(message, status = 400) { super(message); this.status = status; } }
+export class ApiError extends Error { constructor(message, status = 400, details = {}) { super(message); this.status = status; this.details = details; } }
 export function languageCode(value) { return LANGUAGES[value] || 'en-IN'; }
 function languageName(value) { return { 'en-IN': 'English', 'hi-IN': 'Hindi in Devanagari', 'mr-IN': 'Marathi in Devanagari' }[languageCode(value)]; }
 function text(value, max = 16000) { return typeof value === 'string' ? value.trim().slice(0, max) : ''; }
@@ -45,9 +45,13 @@ async function sarvam(path, key, payload, fetcher, multipart = false) {
   catch { throw new ApiError('Sarvam could not be reached. Please retry in a moment.', 502); }
   const data = await response.json().catch(() => ({}));
   if (!response.ok) {
-    const status = response.status === 429 ? 429 : response.status === 401 || response.status === 403 ? 401 : 502;
-    const hint = status === 429 ? 'Sarvam is rate-limiting requests. Wait a moment and retry.' : status === 401 ? 'Sarvam rejected the API key. Check your key in Settings.' : response.status === 402 ? 'Your Sarvam account needs credits.' : 'Sarvam could not complete that request. Retry or check the configured model.';
-    throw new ApiError(hint, status);
+    const rejectedClip = path === '/speech-to-text' && [400, 422].includes(response.status);
+    const status = response.status === 429 ? 429 : response.status === 401 || response.status === 403 ? 401 : rejectedClip ? 422 : 502;
+    const hint = status === 429 ? 'Sarvam is rate-limiting requests. Wait a moment and retry.' : status === 401 ? 'Sarvam rejected the API key. Check your key in Settings.' : response.status === 402 ? 'Your Sarvam account needs credits.' : rejectedClip ? 'Sarvam rejected this recording. Retry with a WAV clip under 30 seconds.' : 'Sarvam could not complete that request. Please retry.';
+    const safeId = value => typeof value === 'string' && /^[a-zA-Z0-9_:.\-]{1,160}$/.test(value) && !value.includes(key) ? value : undefined;
+    const code = safeId(data.error?.code), requestId = safeId(data.error?.request_id || data.request_id);
+    console.error('Sarvam request failed', JSON.stringify({ path, status: response.status, code, requestId }));
+    throw new ApiError(hint, status, { ...(code ? { code } : {}), ...(requestId ? { requestId } : {}) });
   }
   return data;
 }
@@ -123,5 +127,5 @@ export async function handleApi(request, env = {}, fetcher = fetch) {
     const answer = text(body.answer, 5000); if (!answer) throw new ApiError('Write or say your answer before checking it.');
     const reply = await chat(`Reply in ${language}, at most 120 words. Evaluate the learner's answer to this challenge: ${JSON.stringify(skill.challenge)}. Use the source skill: ${JSON.stringify(skill)}. Identify what is correct, one missing point if any, and one next action. Be encouraging and specific. Do not claim mastery or issue certifications.`, [{ role: 'user', content: answer }], key, env, fetcher);
     return json({ reply });
-  } catch (error) { return json({ error: error instanceof ApiError ? error.message : 'Something went wrong. Please retry.' }, error instanceof ApiError ? error.status : 500); }
+  } catch (error) { return json({ error: error instanceof ApiError ? error.message : 'Something went wrong. Please retry.', ...(error instanceof ApiError ? error.details : {}) }, error instanceof ApiError ? error.status : 500); }
 }

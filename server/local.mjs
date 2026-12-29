@@ -1,7 +1,7 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { handleApi } from './api.mjs';
-const assets = { '/': ['index.html', 'text/html; charset=utf-8'], '/index.html': ['index.html', 'text/html; charset=utf-8'], '/style.css': ['style.css', 'text/css; charset=utf-8'], '/app.js': ['app.js', 'text/javascript; charset=utf-8'], '/voice-demo.wav': ['voice-demo.wav', 'audio/wav'], '/voice-demo.mp3': ['voice-demo.mp3', 'audio/mpeg'] };
+const assets = { '/tour.js': ['tour.js', 'text/javascript; charset=utf-8'], '/tour.css': ['tour.css', 'text/css; charset=utf-8'], '/': ['index.html', 'text/html; charset=utf-8'], '/index.html': ['index.html', 'text/html; charset=utf-8'], '/style.css': ['style.css', 'text/css; charset=utf-8'], '/app.js': ['app.js', 'text/javascript; charset=utf-8'], '/voice-demo.wav': ['voice-demo.wav', 'audio/wav'], '/voice-demo.mp3': ['voice-demo.mp3', 'audio/mpeg'] };
 const server = createServer(async (req, res) => {
   try {
     const url = new URL(req.url, `http://${req.headers.host}`);

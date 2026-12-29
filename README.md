@@ -10,6 +10,8 @@ An expert often knows *when* to change something without being able to write a m
 
 ## Demo
 
+A short first-run introduction explains the three steps: **teach by voice → show a photo cue → let someone learn**. Use **Quick tour** in the header to reopen it; returning users with saved skills are not interrupted.
+
 **[Open the live Hunar studio](https://hunar-skill-relay.krishnaveni564091.chatgpt.site)** · **[Public source](https://github.com/sakshiselmokar/sarvam-year-end-hackathon)**
 
 ![Hunar studio library](docs/screenshots/library.jpg)
@@ -26,7 +28,7 @@ The sample experts are fictional. Their cards and sample interview are authored 
 ## What works
 
 - Expert interview with one contextual follow-up question at a time.
-- Prominent push-to-talk voice docks on expert and learner screens. Voice mode records, transcribes, sends the turn, and reads the reply automatically; manual recording still allows transcript review. Clips stop at 28 seconds.
+- Prominent push-to-talk voice docks on expert and learner screens. Voice mode records, transcribes, sends the turn, and reads the reply automatically; manual recording still allows transcript review. Clips stop at 28 seconds. Browser recordings are normalized to mono 16 kHz WAV before transcription, with a near-silence check. A failed clip stays in the tab for playback, download and retry.
 - A real pre-generated Sarvam Hindi preview with native MP3 controls and direct download; live generated replies also have visible replay/download controls.
 - Up to four expert reference photos with captions, optional step links, gallery/lightbox, local persistence and JSON export. Photo captions ground AI replies; image pixels are not sent to the language model.
 - Structured skill extraction: steps, reasons, decisions, common mistakes, recovery and a scenario challenge.
@@ -94,7 +96,7 @@ Skill library → browser localStorage → JSON / Markdown export
 ## Data and honest limits
 
 - Skills and transcripts are saved in the current browser, not a shared cloud library. Export to move them to another device.
-- Recording audio is uploaded to Sarvam for transcription; microphone recordings themselves are not stored by Hunar. The bundled Hindi preview is original, pre-generated Bulbul speech, clearly labelled as a preview. Text sent to AI is processed by Sarvam. Do not upload confidential material without permission.
+- Recording audio is uploaded to Sarvam for transcription; microphone recordings are held only in the current tab for retry/playback and are cleared on navigation or a new recording; they are not saved to localStorage or a shared database. The bundled Hindi preview is original, pre-generated Bulbul speech, clearly labelled as a preview. Text sent to AI is processed by Sarvam. Do not upload confidential material without permission.
 - Source quote matching checks verbatim evidence, not the truth of the expert's claim. Generated steps and explanations still need expert review.
 - The language selector changes live conversation and speech language. Existing cards and prewritten sample content are not automatically translated.
 - Reference photos are resized in the browser (JPEG/PNG/WebP input, four photos maximum, 8 MB per original and 1.5 MB total encoded after compression). They remain on the device and in exported JSON. AI uses expert-written captions and cannot judge cooking doneness from pixels.
