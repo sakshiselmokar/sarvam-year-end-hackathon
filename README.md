@@ -6,6 +6,8 @@
 
 **Example:** Maa explains in Hindi how she checks poha texture. A beginner asks in Marathi what to do when it is dry. Hunar answers from her captured know-how and speaks the answer aloud.
 
+**[Watch the demo video (2 min)](https://github.com/sakshiselmokar/sarvam-year-end-hackathon/blob/main/docs/hunar-demo-video.mp4)** · recorded from the live app, with AI narration and English captions; pauses edited for time.
+
 **Start here:** open the live site and press **Try the cooking demo**. Sample voices, an illustrative photo and the learner question are already supplied. No microphone, photo upload or setup is needed for this walkthrough; Sarvam processes the example live.
 
 Hunar is a voice-first skill-transfer studio built for the **Sarvam Year-End Hackathon 2026**, in the **Learn a New Skill** track.
