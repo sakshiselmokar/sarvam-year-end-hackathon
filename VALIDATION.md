@@ -47,3 +47,7 @@ Chrome extension connected and the live Sarvam MP3 preview was verified advancin
 ## Prepared cooking walkthrough
 
 The full supplied-media pipeline passed against real Sarvam APIs: Hindi sample WAV transcription → expert follow-up → five-step skill extraction with photo-caption provenance → Marathi question WAV transcription → grounded answer → 413,184-byte MP3 spoken reply. The test is reproducible with `node --env-file=.env scripts/demo-smoke.mjs`. This is a supplied-voice integration test, not a claim of physical microphone success. The new one-click UI removes microphone and photo setup from the first-time demonstration.
+
+## Chrome one-click verification
+
+The prepared demo completed in actual Chrome: supplied Hindi voice was transcribed, interview and skill card were generated, Marathi voice was transcribed, and a grounded answer plus MP3 were produced. Open this skill saved the generated six-step card with the compressed 1000px illustrative photo; the photo gallery was visibly verified. Native direct image/sample WAV loading was inconsistent in that run, so photo rendering was changed to the working fetch→Blob path, native sample playback to MP3, and static assets gained decode caching and byte-range support. Narration now finishes before the next voice begins. These final presentation changes are being retested. 22 focused checks cover the API, microphone cleanup/timeout/silence, WAV interoperability and binary/range serving.

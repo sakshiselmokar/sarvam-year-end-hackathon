@@ -17,3 +17,5 @@
 .voice-recording-error{margin-top:15px;padding:15px;border:1px solid #e6b59e;border-radius:9px;background:#fff5ec;color:#7f4c36;font-size:14px}.voice-recording-error p{margin:7px 0 12px}.voice-recording-error audio{display:block;width:100%;max-width:420px;margin-bottom:12px}.voice-recording-error>div{display:flex;align-items:center;gap:15px;flex-wrap:wrap}.voice-recording-error a{font-size:13px;color:#315d43;text-decoration:underline}
 
 .skill-art .poha-photo{width:100%;height:100%;object-fit:cover}.hero-copy>p{max-width:420px}
+
+.poha-photo[data-poha-photo]{opacity:0;transition:opacity .15s}.poha-photo.photo-ready{opacity:1}

@@ -1,7 +1,7 @@
 # Demo assets and provenance
 
 - `web/demo/poha.png`: original image generated with the built-in ImageGen tool. It is labelled **AI-generated illustration** in the app; it is not evidence of a real expert’s cooking or food safety.
-- `web/demo/expert.wav` and `web/demo/learner.wav`: original, pre-generated Sarvam Bulbul v4 Flash speech for the authored Hindi expert explanation and Marathi learner question in `web/demo/recipe.json`.
+- `web/demo/expert.wav`, `web/demo/learner.wav` and their `.mp3` playback versions: original, pre-generated Sarvam Bulbul v4 Flash speech for the authored Hindi expert explanation and Marathi learner question in `web/demo/recipe.json`.
 - `web/voice-demo.mp3` and `web/voice-demo.wav`: original pre-generated Sarvam Hindi introduction.
 - App icons and the remaining skill illustrations are original inline SVG code.
 
