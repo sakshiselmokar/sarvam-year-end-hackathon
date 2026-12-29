@@ -18,6 +18,10 @@ Practical knowledge often lives in a person's hands and memory: knowing when tea
 
 Hunar interviews the expert, builds a structured and editable skill card, and gives a learner an apprentice grounded in that card. The card preserves steps, reasons, decision points, pitfalls, recovery actions, source quotes and a practical challenge. The learner can ask in a different supported language and hear the answer aloud.
 
+## Featured cooking demo
+
+Maa’s soft, fluffy poha demonstrates the difference between a recipe and lived expertise: press a flake to check texture, rescue a dry batch with a little water and recheck, and acknowledge that very mushy flakes cannot be fully restored. An expert can explain in Hindi and a learner can ask the practical recovery question in Marathi. The featured sample is fictional and clearly labelled.
+
 ## Innovation
 
 The unit of knowledge is a decision, not a transcript. Hunar asks how the expert recognizes that a step is working and what they change when it isn't. That knowledge becomes both a usable guide and a source for interactive learning. Verbatim quote checks and visible sample labels make the provenance more inspectable.

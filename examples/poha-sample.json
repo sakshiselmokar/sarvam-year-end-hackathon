@@ -1,0 +1,81 @@
+{
+  "id": "sample-poha",
+  "sample": true,
+  "art": "poha",
+  "title": "Maa’s soft, fluffy poha",
+  "summary": "A recipe tells you the steps. Maa tells you how the flakes should feel—and how to rescue a dry batch.",
+  "expert": "Meera Aunty",
+  "initials": "MA",
+  "category": "Kitchen wisdom",
+  "duration": "15 min",
+  "languages": "Hindi · English",
+  "language": "hi-IN",
+  "steps": [
+    {
+      "title": "Choose the flakes, then rinse briefly",
+      "detail": "For this sample, use 1 cup of thick poha. Rinse briefly in a sieve and drain. Do not leave it soaking in a bowl of water.",
+      "why": "Thick flakes soften while resting. Prolonged soaking can make them lose their shape."
+    },
+    {
+      "title": "Let your fingers be the timer",
+      "detail": "Rest the drained poha for about 5 minutes. Press one flake between clean fingers: it should flatten easily but still hold its shape.",
+      "why": "The texture check matters more than an exact resting time. Different flakes absorb water differently."
+    },
+    {
+      "title": "Prepare a gentle onion base",
+      "detail": "Warm 1 tablespoon of oil over medium heat. Add half a teaspoon of mustard seeds and a few curry leaves carefully. Once they splutter, add one small chopped onion. Stir until translucent, then lower the heat and add a quarter teaspoon of turmeric.",
+      "why": "A gentle base gives flavour without scorching the turmeric or drying the poha."
+    },
+    {
+      "title": "Fold, cover briefly, and check",
+      "detail": "Add the softened poha and salt to taste. Fold gently into the onion base over low heat. Cover for about 1 minute, then check a flake.",
+      "why": "Gentle folding keeps the flakes intact; a short covered rest distributes the moisture."
+    },
+    {
+      "title": "Finish after the heat is off",
+      "detail": "When the flakes are soft and separate, turn off the heat. Add lemon juice to taste and chopped coriander. Serve warm.",
+      "why": "Add lemon at the end so you can adjust the final taste without cooking it further."
+    }
+  ],
+  "decisions": [
+    {
+      "condition": "A rested flake still feels hard in the centre",
+      "action": "Sprinkle 1 tablespoon of water evenly, rest for another 2 minutes, then press a flake again. Add water gradually rather than soaking the whole batch."
+    },
+    {
+      "condition": "The cooked poha is dry or firm",
+      "action": "Sprinkle 1 tablespoon of water over the batch, cover on low heat for about 1 minute, then check again. Fold gently."
+    },
+    {
+      "condition": "The flakes are mushy or sticking together",
+      "action": "Do not add more water. Spread gently in the pan and leave uncovered over low heat briefly, without repeated stirring. Very mushy flakes cannot be fully restored; rinse less next time."
+    }
+  ],
+  "pitfalls": [
+    {
+      "mistake": "Soaking poha like rice",
+      "fix": "Rinse briefly, drain, rest, then test a flake with your fingers."
+    },
+    {
+      "mistake": "Pouring in a cup of water to fix dry poha",
+      "fix": "Start with 1 tablespoon, cover briefly and check. Add only a little at a time."
+    },
+    {
+      "mistake": "Stirring hard to break up wet lumps",
+      "fix": "Fold gently. Excess stirring breaks softened flakes and makes the texture worse."
+    }
+  ],
+  "challenge": {
+    "question": "Your poha is cooked, but the flakes feel dry and firm. Would you pour in a cup of water? What would Maa try first, and how would she check it?",
+    "answer": "Sprinkle only 1 tablespoon of water evenly, cover on low heat for about 1 minute, then check a flake. Add gradually and fold gently; a cup of water can make the batch mushy."
+  },
+  "sourceQuotes": [
+    "“घड़ी से पहले एक दाना दबाकर देखो। नरम हो, लेकिन अपना आकार न छोड़े।”",
+    "“सूखा लगे तो थोड़ा पानी छिड़को, पूरा गिलास मत डालो।”"
+  ],
+  "sampleQuestions": [
+    "My poha is dry. How do I rescue it?",
+    "How do I know the flakes are ready?",
+    "What if it turns mushy?"
+  ]
+}

@@ -14,7 +14,7 @@ An expert often knows *when* to change something without being able to write a m
 
 ![Hunar studio library](docs/screenshots/library.jpg)
 
-1. Open the studio and explore one of the three clearly labelled sample skills.
+1. Open the studio and select **Maa’s soft, fluffy poha**, the featured cooking demonstration.
 2. Select **Capture a skill** and explain a practical skill by typing or recording a short voice note.
 3. Answer the apprentice's follow-up question about a cue, mistake or decision.
 4. Select **Create the skill card**. Review the steps, decisions, pitfalls and verbatim source quotes.
@@ -101,9 +101,11 @@ Skill library → browser localStorage → JSON / Markdown export
 
 ## Example skill
 
-Import [the live-generated block-printing card](examples/block-printing-captured.json) to explore a complete captured skill. This is generated from an authored demonstration script, not a real expert interview.
+Import [the cooking sample card](examples/poha-sample.json) to rehearse the featured demo, or [the live-generated block-printing card](examples/block-printing-captured.json) to explore an additional captured skill. This is generated from an authored demonstration script, not a real expert interview.
 
 ## Submission materials
+
+The cooking walkthrough captures the difference between a recipe and practical know-how: a soft-but-intact flake, gradual water adjustment, and an honest limit when poha is already mushy.
 
 See [SUBMISSION.md](SUBMISSION.md) for a paste-ready description, [DEMO_SCRIPT.md](DEMO_SCRIPT.md) for the recording walkthrough, and [VALIDATION.md](VALIDATION.md) for verified checks.
 

@@ -109,7 +109,7 @@ export async function handleApi(request, env = {}, fetcher = fetch) {
     }
     const skill = normalizeSkill(body.skill);
     if (path === '/api/learn') {
-      const reply = await chat(`Reply in ${language}, at most 130 words. Coach a beginner using ONLY this expert skill card: ${JSON.stringify(skill)}. Refer to the relevant step or decision by its title, and explain the source of your advice. If asked something outside the card, say the expert has not covered it and suggest a specific follow-up to ask them. Do not invent measurements, safety claims or missing instructions. Ask one short check-for-understanding question when helpful.`, cleanMessages(body.messages), key, env, fetcher);
+      const reply = await chat(`Reply in ${language}, at most 130 words. Coach a beginner using ONLY this expert skill card: ${JSON.stringify(skill)}. Refer to the relevant step or decision by its meaning, and explain the source of your advice. Use short, natural everyday language. In Hindi or Marathi, do not transliterate English step headings or read them aloud; explain the action directly in the selected language. For quantities, use everyday terms such as बड़ा चम्मच in Hindi and मोठा चमचा in Marathi rather than English tablespoon. If asked something outside the card, say the expert has not covered it and suggest a specific follow-up to ask them. Do not invent measurements, safety claims or missing instructions. Ask one short check-for-understanding question when helpful.`, cleanMessages(body.messages), key, env, fetcher);
       return json({ reply });
     }
     const answer = text(body.answer, 5000); if (!answer) throw new ApiError('Write or say your answer before checking it.');

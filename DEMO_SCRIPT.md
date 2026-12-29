@@ -1,42 +1,64 @@
-# Hunar — 100-second demo
+# Hunar — cooking demo, about 100 seconds
 
-## Opening · 0–15 seconds
+**Featured skill:** Maa’s soft, fluffy poha.  
+**Story:** A recipe gives you a timer. Maa teaches you what a flake should feel like, and how to rescue a dry batch.
 
-Show the library. Say:
+Use the featured **Maa’s soft, fluffy poha** card for a fast walkthrough. For a live expert-to-learner recording, capture the short authored explanation below first. The sample expert is fictional; do not present this script as a real family interview.
 
-“Every family and workshop has someone who knows things you can't quite get from a manual. Hunar helps another person learn that know-how, in their own language.”
+## Opening · 0–12 seconds
 
-## Capture · 15–40 seconds
+Show the cooking card in the library. Say:
 
-Select Capture a skill. Title: **A clean first block print**.
+“A recipe says ‘cook for five minutes’. But your mother knows when the texture is right—and what to do when it goes wrong. Hunar helps pass on that experience.”
 
-Say or paste this authored demo explanation:
+## Interview · 12–40 seconds
 
-“I teach block printing. Use prewashed dry cotton, flat on a padded table. Spread fabric paint in a thin layer on a tray. Dip only the carved face of the block. Print on scrap first. If the edges bleed, reduce the paint and test again. If a corner is faint, press evenly with your palm without rocking. Lift straight up so it doesn't smear. Follow the paint maker's instructions for drying.”
+Select Capture a skill. Title: **Maa’s soft, fluffy poha**. Set conversation language to Hindi.
 
-Show the live follow-up. Answer it based on the example. If it asks how to recognize too much paint: “On the scrap test, the fine lines fill in and the edges spread. I reduce the paint and test again before printing the real fabric.”
+Record or paste this first turn (split into shorter clips if needed):
 
-## Extract · 40–60 seconds
+“मैं एक कप मोटे पोहे छलनी में थोड़ा धोकर पानी निकाल देती हूँ। पानी में भिगोकर नहीं रखती। लगभग पाँच मिनट बाद एक दाना उँगलियों से दबाती हूँ। वह आसानी से दबना चाहिए, पर उसका आकार बना रहे। बीच से कड़ा हो तो एक बड़ा चम्मच पानी छिड़ककर दो मिनट और रखती हूँ, फिर जाँचती हूँ।”
 
-Select Create the skill card. Show the steps, then What if…. Point out that the card captured the decision about bleeding edges. Show a verbatim source quote. Say: “The important part is what the expert notices, and what they change.”
+Show the AI’s follow-up. Answer with the relevant detail from this second authored turn:
 
-## Learn · 60–85 seconds
+“प्याज़ वाले हल्दी के तड़के में नरम पोहे और स्वाद के हिसाब से नमक डालकर हल्के हाथ से मिलाती हूँ। धीमी आँच पर लगभग एक मिनट ढकती हूँ। पोहे सूखे लगें तो एक बड़ा चम्मच पानी छिड़ककर एक मिनट ढकती हूँ और फिर जाँचती हूँ। पूरा गिलास पानी नहीं डालना। बहुत गीले या चिपचिपे हों तो और पानी मत डालो, ज़ोर से मत चलाओ। धीरे फैलाकर थोड़ी देर खुला रखो। बहुत गल चुके पोहे पूरी तरह वापस नहीं सुधरते। गैस बंद करके नींबू और धनिया डालती हूँ।”
 
-Select Ask & learn. Choose Marathi. Ask: **माझ्या छापाच्या कडा पसरत आहेत. मी काय बदलू?**
+If the AI asks about the onion base, the full authored sample interview in `examples/poha-interview.json` provides it. Do not invent details while claiming they came from the expert.
 
-Show the localized live answer. Select Listen to hear Bulbul. Say: “The learner can ask in another language, and the answer stays grounded in this skill.”
+## Capture the decisions · 40–60 seconds
+
+Select Create the skill card. Show the texture check, then **What if…**.
+
+Point out **dry or firm poha → a tablespoon of water, a brief covered rest, then check again**. Say:
+
+“The important knowledge is the decision: what you notice, what you change, and how you know it helped.”
+
+## Learner moment · 60–85 seconds
+
+Select Ask & learn. Choose Marathi. Ask:
+
+**“माझे पोहे शिजले आहेत, पण कोरडे आणि कडक वाटत आहेत. मी एक ग्लास पाणी घालू का?”**
+
+Show the live answer and select Listen. It should be grounded in the expert’s gradual-water recovery rather than inventing a different recipe.
 
 ## Close · 85–100 seconds
 
-Open Try it yourself. Answer the challenge. Briefly show the feedback and Export.
+Open Try it yourself. Explain the adjustment in your own words and show feedback. Briefly show Export.
 
-“Saaras listens. Sarvam 105B interviews, structures and coaches. Bulbul speaks. Human experience stays at the centre.”
+“Saaras listens, Sarvam 105B asks and teaches, and Bulbul speaks. The know-how stays human.”
+
+## Fast rehearsal
+
+1. Open the featured poha sample card.
+2. Show its steps and What if… decisions.
+3. Ask the dry-poha question in Marathi and play the live answer.
+4. Answer the practice question and export the guide.
+5. Clearly describe the card as an authored sample; the AI responses are live when connected.
 
 ## Recording notes
 
-- Begin with a fresh capture and an empty learner conversation.
-- This authored script is a demonstration; do not present it as an interview with a real craftsperson.
-- If recording a microphone clip, stop before 28 seconds; split the explanation into short turns.
-- If a live response takes longer, pause the recording or show a truthful cut. Never substitute a canned response while claiming it is live.
-- Use the labelled sample journey only as an explicitly described fallback.
-- Keep the key and Settings password input out of the recording.
+- Browser voice clips stop automatically at 28 seconds. Use separate short turns.
+- Allow time for live replies; pause the recording or use a clearly edited cut if needed.
+- Do not substitute a prewritten response while claiming it is live.
+- Keep API settings and keys out of the recording.
+- Use the organizer’s final form for actual submission.
