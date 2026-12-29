@@ -33,3 +33,9 @@ The local studio was opened in the in-app browser. The illustrated library, skil
 ## Cooking demo update
 
 The featured sample, illustration, prewritten expert interview, downloadable example and recording script now use soft poha. A real Sarvam 105B Marathi recovery answer was checked: it rejected adding a whole glass of water and used the source’s one-tablespoon, low-heat, check-again approach. Learner prompting was refined to explain actions naturally rather than transliterating English step headings. The 12 API checks still pass.
+
+## Voice-first and photo-reference update
+
+15 API checks pass, including photo-caption grounding without image-byte transmission and MP3 response MIME validation. The generated WAV preview was verified as mono 24 kHz, 16-bit PCM, 18.64 seconds with a non-zero waveform (RMS about 5,199 on a signed 16-bit scale). A real Bulbul MP3 preview was generated. The browser native MP3 player reported playback advancing, unmuted, readyState 4 and no media error; this does not establish speaker audibility on the user’s device. Mock browser checks covered record→transcribe→auto-send, microphone track cleanup, automatic read toggle, photo retention, captions-only payloads and SVG rejection. Physical microphone input and user device sound require a user check.
+
+A real JPEG test attachment was selected through the browser file chooser, compressed, captioned and saved into the capture draft; its thumbnail and caption were visibly verified. The QA-only attachment was then removed. No cooking-photo recognition was claimed.

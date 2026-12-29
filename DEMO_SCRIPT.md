@@ -7,7 +7,7 @@ Use the featured **Maa’s soft, fluffy poha** card for a fast walkthrough. For 
 
 ## Opening · 0–12 seconds
 
-Show the cooking card in the library. Say:
+Briefly play **Hear Hunar · Hindi preview** so judges immediately hear Sarvam. Then show the cooking card. Say:
 
 “A recipe says ‘cook for five minutes’. But your mother knows when the texture is right—and what to do when it goes wrong. Hunar helps pass on that experience.”
 
@@ -15,7 +15,11 @@ Show the cooking card in the library. Say:
 
 Select Capture a skill. Title: **Maa’s soft, fluffy poha**. Set conversation language to Hindi.
 
-Record or paste this first turn (split into shorter clips if needed):
+Select **Start voice interview**. Record the first turn, then tap **Finish & send**; the reply is spoken automatically. Split longer explanations into shorter clips.
+
+If you have your own cooking photo, add it with a caption explaining the texture cue before creating the card. Do not present an unrelated or generated photo as evidence from an expert.
+
+First turn:
 
 “मैं एक कप मोटे पोहे छलनी में थोड़ा धोकर पानी निकाल देती हूँ। पानी में भिगोकर नहीं रखती। लगभग पाँच मिनट बाद एक दाना उँगलियों से दबाती हूँ। वह आसानी से दबना चाहिए, पर उसका आकार बना रहे। बीच से कड़ा हो तो एक बड़ा चम्मच पानी छिड़ककर दो मिनट और रखती हूँ, फिर जाँचती हूँ।”
 

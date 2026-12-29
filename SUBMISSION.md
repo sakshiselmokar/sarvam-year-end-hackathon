@@ -35,7 +35,7 @@ The unit of knowledge is a decision, not a transcript. Hunar asks how the expert
 
 ## MVP features
 
-Expert capture; editable transcription; skill-card extraction; decision guidance; grounded learner chat; practical challenge; read-aloud; saved local library; JSON sharing; Markdown guides; responsive UI; three clearly identified fictional sample experiences.
+Push-to-talk expert and learner conversations with automatic transcription and spoken replies; visible native MP3 playback; expert photo references with captions and step links; expert capture; editable manual transcription; skill-card extraction; decision guidance; grounded learner chat; practical challenge; read-aloud; saved local library; JSON sharing; Markdown guides; responsive UI; three clearly identified fictional sample experiences.
 
 ## Original work
 

@@ -26,7 +26,9 @@ The sample experts are fictional. Their cards and sample interview are authored 
 ## What works
 
 - Expert interview with one contextual follow-up question at a time.
-- Browser microphone capture, automatically stopped at 28 seconds, and editable transcription before sending.
+- Prominent push-to-talk voice docks on expert and learner screens. Voice mode records, transcribes, sends the turn, and reads the reply automatically; manual recording still allows transcript review. Clips stop at 28 seconds.
+- A real pre-generated Sarvam Hindi preview with native MP3 controls and direct download; live generated replies also have visible replay/download controls.
+- Up to four expert reference photos with captions, optional step links, gallery/lightbox, local persistence and JSON export. Photo captions ground AI replies; image pixels are not sent to the language model.
 - Structured skill extraction: steps, reasons, decisions, common mistakes, recovery and a scenario challenge.
 - Verbatim source quote checks: generated quotes are retained only when they occur in the expert's own messages.
 - Skill-grounded learner conversation, including an instruction to acknowledge missing source details.
@@ -92,12 +94,19 @@ Skill library → browser localStorage → JSON / Markdown export
 ## Data and honest limits
 
 - Skills and transcripts are saved in the current browser, not a shared cloud library. Export to move them to another device.
-- Recording audio is uploaded to Sarvam for transcription; audio itself is not stored by Hunar. Text sent to AI is processed by Sarvam. Do not upload confidential material without permission.
+- Recording audio is uploaded to Sarvam for transcription; microphone recordings themselves are not stored by Hunar. The bundled Hindi preview is original, pre-generated Bulbul speech, clearly labelled as a preview. Text sent to AI is processed by Sarvam. Do not upload confidential material without permission.
 - Source quote matching checks verbatim evidence, not the truth of the expert's claim. Generated steps and explanations still need expert review.
 - The language selector changes live conversation and speech language. Existing cards and prewritten sample content are not automatically translated.
-- The MVP supports short voice turns, not full-duplex calls or telephony. It does not clone an expert's voice.
+- Reference photos are resized in the browser (JPEG/PNG/WebP input, four photos maximum, 8 MB per original and 1.5 MB total encoded after compression). They remain on the device and in exported JSON. AI uses expert-written captions and cannot judge cooking doneness from pixels.
+- The MVP supports short push-to-talk voice turns, not full-duplex calls or telephony. It does not clone an expert's voice.
 - No real expert recordings, customer transcripts or proprietary Boondi/Gantry code are included. This implementation is new for the hackathon.
 - High-risk professional training is outside the intended use. Hunar is a practical knowledge aid, not a certification system.
+
+## Voice and photos demo
+
+Choose **Teach by voice**, allow microphone access, speak a short turn, then tap **Finish & send**. Saaras transcribes, Hunar asks its follow-up, and Bulbul reads it aloud. Use the native audio controls or download the MP3 if automatic playback is blocked. A moving playback timeline does not prove the device speakers are audible.
+
+Attach a reference photo, caption the observable detail (for example, “soft flakes that still hold their shape”), and create the card. The learner can see the photo and ask about the expert’s caption. This is expert-described visual knowledge, not automated image analysis.
 
 ## Example skill
 
