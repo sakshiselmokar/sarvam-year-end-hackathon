@@ -6,6 +6,12 @@
 **Live demo:** https://hunar-skill-relay.krishnaveni564091.chatgpt.site  
 **GitHub:** https://github.com/sakshiselmokar/sarvam-year-end-hackathon
 
+## In one sentence
+
+Maa explains how she makes soft poha in Hindi; a beginner can learn that know-how, ask a recovery question in Marathi, and hear the answer.
+
+The live site has a **Try the cooking demo** button with all sample media supplied, so judges can understand and test the complete flow without microphone or upload setup.
+
 ## Short description
 
 Hunar turns an expert's lived experience into an interactive apprenticeship. Speak naturally in your language; an AI apprentice asks about the cues, mistakes and decisions a manual usually misses. Review the resulting skill card, then let another person learn from that same knowledge through conversation and practical challenges.

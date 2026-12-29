@@ -1,14 +1,24 @@
 # Hunar · हुनर
 
-### Someone knows. Someone could learn.
+### Teach a skill by voice. Let someone else learn it.
 
-**Turn lived experience into an interactive apprenticeship, in your own language.**
+**Hunar turns a person’s practical know-how into a skill someone else can learn by conversation.**
+
+**Example:** Maa explains in Hindi how she checks poha texture. A beginner asks in Marathi what to do when it is dry. Hunar answers from her captured know-how and speaks the answer aloud.
+
+**Start here:** open the live site and press **Try the cooking demo**. Sample voices, an illustrative photo and the learner question are already supplied. No microphone, photo upload or setup is needed for this walkthrough; Sarvam processes the example live.
 
 Hunar is a voice-first skill-transfer studio built for the **Sarvam Year-End Hackathon 2026**, in the **Learn a New Skill** track.
 
 An expert often knows *when* to change something without being able to write a manual. Hunar interviews them about observable cues, decisions, mistakes and recovery. It turns their answers into an editable skill card, then helps a beginner learn from that specific knowledge.
 
-## Demo
+## One-click demo
+
+Click **Try the cooking demo**. Watch three stages: **Hear the expert → Keep the know-how → Ask & learn**. The supplied Hindi voice is transcribed, a contextual interview question and skill card are generated, then a supplied Marathi learner question receives a grounded spoken answer. Click **Open this skill** to explore the generated card and photo.
+
+Sample media are clearly labelled. The demo does not pretend that a real expert is speaking live or that the image has been visually analyzed.
+
+## Create your own skill
 
 A short first-run introduction explains the three steps: **teach by voice → show a photo cue → let someone learn**. Use **Quick tour** in the header to reopen it; returning users with saved skills are not interrupted.
 

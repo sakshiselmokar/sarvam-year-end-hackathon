@@ -84,6 +84,7 @@
 
   function cookingSample() {
     close();
+    if(window.HunarDemo){window.HunarDemo.start();return;}
     click('[data-nav="library"]');
     click('[data-skill="sample-poha"]');
     $('#main h1')?.scrollIntoView({ block: 'start', behavior: 'smooth' });
@@ -103,9 +104,9 @@
       <div class="ht-mark" aria-hidden="true">ह</div>
       <p class="ht-eyebrow">HUMAN EXPERIENCE. PASSED ON.</p>
       <h2 id="ht-title">Someone knows.<br>Someone could learn.</h2>
-      <p id="ht-description" class="ht-description">Turn a short conversation into a practical skill someone else can carry forward.</p>
+      <p id="ht-description" class="ht-description">Teach a practical skill by voice. Keep its steps and photo cues. Let someone else ask and learn in their own language.</p>
       <div class="ht-three"><span><b>1</b> Speak your know-how</span><span><b>2</b> Show the little details</span><span><b>3</b> Let someone learn</span></div>
-      <div class="ht-actions ht-welcome-actions"><button type="button" class="ht-primary" data-ht="tour">Take the 45-second tour</button><button type="button" class="ht-secondary" data-ht="sample">Try the cooking sample</button></div>
+      <div class="ht-actions ht-welcome-actions"><button type="button" class="ht-primary" data-ht="tour">Take the 45-second tour</button><button type="button" class="ht-secondary" data-ht="sample">Run the cooking demo</button></div>
       <button type="button" class="ht-skip" data-ht="close">Skip for now</button>`;
     bind();
     content.querySelector('[data-ht="tour"]').focus();

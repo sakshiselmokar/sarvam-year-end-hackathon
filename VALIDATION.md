@@ -43,3 +43,7 @@ A real JPEG test attachment was selected through the browser file chooser, compr
 ## Chrome and introduction checks
 
 Chrome extension connected and the live Sarvam MP3 preview was verified advancing with no media error. The physical mic attempt did not yield a usable transcript: the provider returned an error, so full voice capture is not yet recorded as passed. Browser WebM normalization to 16 kHz PCM WAV, persistent recording retry/download, silence detection, microphone permission timeout/cancellation and recorder-failure cleanup were added. 19 focused checks pass. The first-run introduction and all three real-screen tour steps were visually checked in the local preview. Chrome automated photo selection was blocked by the extension’s file-URL permission; the user was offered manual photo selection. Remaining full Chrome checks will be completed against the updated deployment.
+
+## Prepared cooking walkthrough
+
+The full supplied-media pipeline passed against real Sarvam APIs: Hindi sample WAV transcription → expert follow-up → five-step skill extraction with photo-caption provenance → Marathi question WAV transcription → grounded answer → 413,184-byte MP3 spoken reply. The test is reproducible with `node --env-file=.env scripts/demo-smoke.mjs`. This is a supplied-voice integration test, not a claim of physical microphone success. The new one-click UI removes microphone and photo setup from the first-time demonstration.

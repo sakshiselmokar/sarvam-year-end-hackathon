@@ -1,7 +1,7 @@
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { handleApi } from './api.mjs';
-const assets = { '/tour.js': ['tour.js', 'text/javascript; charset=utf-8'], '/tour.css': ['tour.css', 'text/css; charset=utf-8'], '/': ['index.html', 'text/html; charset=utf-8'], '/index.html': ['index.html', 'text/html; charset=utf-8'], '/style.css': ['style.css', 'text/css; charset=utf-8'], '/app.js': ['app.js', 'text/javascript; charset=utf-8'], '/voice-demo.wav': ['voice-demo.wav', 'audio/wav'], '/voice-demo.mp3': ['voice-demo.mp3', 'audio/mpeg'] };
+const assets = { '/demo.js': ['demo.js', 'text/javascript; charset=utf-8'], '/demo.css': ['demo.css', 'text/css; charset=utf-8'], '/demo/recipe.json': ['demo/recipe.json', 'application/json; charset=utf-8'], '/demo/expert.wav': ['demo/expert.wav', 'audio/wav'], '/demo/learner.wav': ['demo/learner.wav', 'audio/wav'], '/demo/poha.png': ['demo/poha.png', 'image/png'], '/tour.js': ['tour.js', 'text/javascript; charset=utf-8'], '/tour.css': ['tour.css', 'text/css; charset=utf-8'], '/': ['index.html', 'text/html; charset=utf-8'], '/index.html': ['index.html', 'text/html; charset=utf-8'], '/style.css': ['style.css', 'text/css; charset=utf-8'], '/app.js': ['app.js', 'text/javascript; charset=utf-8'], '/voice-demo.wav': ['voice-demo.wav', 'audio/wav'], '/voice-demo.mp3': ['voice-demo.mp3', 'audio/mpeg'] };
 const server = createServer(async (req, res) => {
   try {
     const url = new URL(req.url, `http://${req.headers.host}`);

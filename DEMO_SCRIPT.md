@@ -1,68 +1,26 @@
-# Hunar — cooking demo, about 100 seconds
+# Hunar — simple cooking demo
 
-**Featured skill:** Maa’s soft, fluffy poha.  
-**Story:** A recipe gives you a timer. Maa teaches you what a flake should feel like, and how to rescue a dry batch.
+## What are we building?
 
-Use the featured **Maa’s soft, fluffy poha** card for a fast walkthrough. For a live expert-to-learner recording, capture the short authored explanation below first. The sample expert is fictional; do not present this script as a real family interview.
+Hunar helps someone pass on a practical skill by voice, and lets another person learn from it by asking questions in their own language.
 
-## Opening · 0–12 seconds
+**Our example:** Maa knows how soft poha should feel. A beginner wants to rescue a dry batch.
 
-Briefly play **Hear Hunar · Hindi preview** so judges immediately hear Sarvam. Then show the cooking card. Say:
+## Record this walkthrough · about 90 seconds
 
-“A recipe says ‘cook for five minutes’. But your mother knows when the texture is right—and what to do when it goes wrong. Hunar helps pass on that experience.”
+1. Open the live site. Say: “A recipe gives you steps. Someone experienced knows what to notice and what to change. Hunar helps pass on that know-how.”
+2. Click **Try the cooking demo**. No microphone or photo is needed.
+3. Show **Hear the expert**: a supplied Hindi sample voice is transcribed by Saaras. Hunar asks a follow-up.
+4. Show **Keep the know-how**: Sarvam generates the steps and a decision such as dry poha → a little water → cover briefly → check again. The photo is clearly an AI-generated illustration.
+5. Show **Ask & learn**: a supplied Marathi voice asks whether to add a whole glass of water. Hunar answers from the captured skill, then Bulbul speaks the response.
+6. Click **Open this skill**. Show its photo cue, decisions and practice question. Close with: “Someone’s experience becomes someone else’s next step.”
 
-## Interview · 12–40 seconds
+## Honest demo labels
 
-Select Capture a skill. Title: **Maa’s soft, fluffy poha**. Set conversation language to Hindi.
+- Expert and learner voices are original pre-generated Sarvam speech for an authored sample, not a live family interview.
+- Transcription, interview, extraction, coaching and final speech generation run live.
+- The photo is illustrative. Hunar uses the supplied expert caption; it does not judge doneness from pixels.
+- A failed live stage is shown honestly and can be retried. Completed stages are retained.
+- Your own skill can still be captured with the microphone and photo upload; the prepared demo avoids that setup for first-time visitors.
 
-Select **Start voice interview**. Record the first turn, then tap **Finish & send**; the reply is spoken automatically. Split longer explanations into shorter clips.
-
-If you have your own cooking photo, add it with a caption explaining the texture cue before creating the card. Do not present an unrelated or generated photo as evidence from an expert.
-
-First turn:
-
-“मैं एक कप मोटे पोहे छलनी में थोड़ा धोकर पानी निकाल देती हूँ। पानी में भिगोकर नहीं रखती। लगभग पाँच मिनट बाद एक दाना उँगलियों से दबाती हूँ। वह आसानी से दबना चाहिए, पर उसका आकार बना रहे। बीच से कड़ा हो तो एक बड़ा चम्मच पानी छिड़ककर दो मिनट और रखती हूँ, फिर जाँचती हूँ।”
-
-Show the AI’s follow-up. Answer with the relevant detail from this second authored turn:
-
-“प्याज़ वाले हल्दी के तड़के में नरम पोहे और स्वाद के हिसाब से नमक डालकर हल्के हाथ से मिलाती हूँ। धीमी आँच पर लगभग एक मिनट ढकती हूँ। पोहे सूखे लगें तो एक बड़ा चम्मच पानी छिड़ककर एक मिनट ढकती हूँ और फिर जाँचती हूँ। पूरा गिलास पानी नहीं डालना। बहुत गीले या चिपचिपे हों तो और पानी मत डालो, ज़ोर से मत चलाओ। धीरे फैलाकर थोड़ी देर खुला रखो। बहुत गल चुके पोहे पूरी तरह वापस नहीं सुधरते। गैस बंद करके नींबू और धनिया डालती हूँ।”
-
-If the AI asks about the onion base, the full authored sample interview in `examples/poha-interview.json` provides it. Do not invent details while claiming they came from the expert.
-
-## Capture the decisions · 40–60 seconds
-
-Select Create the skill card. Show the texture check, then **What if…**.
-
-Point out **dry or firm poha → a tablespoon of water, a brief covered rest, then check again**. Say:
-
-“The important knowledge is the decision: what you notice, what you change, and how you know it helped.”
-
-## Learner moment · 60–85 seconds
-
-Select Ask & learn. Choose Marathi. Ask:
-
-**“माझे पोहे शिजले आहेत, पण कोरडे आणि कडक वाटत आहेत. मी एक ग्लास पाणी घालू का?”**
-
-Show the live answer and select Listen. It should be grounded in the expert’s gradual-water recovery rather than inventing a different recipe.
-
-## Close · 85–100 seconds
-
-Open Try it yourself. Explain the adjustment in your own words and show feedback. Briefly show Export.
-
-“Saaras listens, Sarvam 105B asks and teaches, and Bulbul speaks. The know-how stays human.”
-
-## Fast rehearsal
-
-1. Open the featured poha sample card.
-2. Show its steps and What if… decisions.
-3. Ask the dry-poha question in Marathi and play the live answer.
-4. Answer the practice question and export the guide.
-5. Clearly describe the card as an authored sample; the AI responses are live when connected.
-
-## Recording notes
-
-- Browser voice clips stop automatically at 28 seconds. Use separate short turns.
-- Allow time for live replies; pause the recording or use a clearly edited cut if needed.
-- Do not substitute a prewritten response while claiming it is live.
-- Keep API settings and keys out of the recording.
-- Use the organizer’s final form for actual submission.
+Use the organizer’s final submission form for actual submission. This recording script is not proof of submission.
